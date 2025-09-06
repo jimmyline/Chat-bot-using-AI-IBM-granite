@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBot Indonesia - Chat</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style_chat.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <span>EduBot</span>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon">
+                        <i class="fas fa-cog"></i>
+                    </button>
+                    <button class="btn-icon">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div class="chat-main">
+            <!-- Area Chat Utama -->
+            <main class="chat-content">
+                <div class="chat-header">
+                    <div class="chat-title">
+                        <h2>Pembelajaran Matematika</h2>
+                        <p>Terakhir aktif: Hari ini, 14:30</p>
+                    </div>
+                    <div class="chat-actions">
+                        <button class="btn-icon">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fas fa-ellipsis-v"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Container untuk pesan-pesan chat -->
+                <div class="messages-container" id="messages"></div>
+
+                <div class="input-container">
+                    <div class="input-actions">
+                        <button class="btn-icon">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fas fa-paperclip"></i>
+                        </button>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" id="userInput" placeholder="Ketik pesan Anda di sini...">
+                        <button class="btn-icon">
+                            <i class="fas fa-smile"></i>
+                        </button>
+                    </div>
+                    <button class="send-button" id="sendBtn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script_chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBot Indonesia - Chat</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style_chat.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <span>EduBot</span>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon">
+                        <i class="fas fa-cog"></i>
+                    </button>
+                    <button class="btn-icon">
+                        <i class="fas fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div class="chat-main">
+            <!-- Area Chat Utama -->
+            <main class="chat-content">
+                <div class="chat-header">
+                    <div class="chat-title">
+                        <h2>Pembelajaran Matematika</h2>
+                        <p>Terakhir aktif: Hari ini, 14:30</p>
+                    </div>
+                    <div class="chat-actions">
+                        <button class="btn-icon">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fas fa-ellipsis-v"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Container untuk pesan-pesan chat -->
+                <div class="messages-container">
+                    <div class="message bot-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <p>Halo! Selamat datang di EduBot. Saya di sini untuk membantu Anda belajar matematika. Ada topik khusus yang ingin Anda pelajari hari ini?</p>
+                            <span class="message-time">14:30</span>
+                        </div>
+                    </div>
+
+                    <div class="message user-message">
+                        <div class="message-content">
+                            <p>Hai EduBot, saya ingin memahami cara menyelesaikan persamaan kuadrat. Bisakah kamu membantu?</p>
+                            <span class="message-time">14:32</span>
+                        </div>
+                    </div>
+
+                    <div class="message bot-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <p>Tentu! Persamaan kuadrat adalah persamaan yang memiliki bentuk umum ax² + bx + c = 0. Ada tiga cara utama untuk menyelesaikannya:</p>
+                            <ol>
+                                <li>Faktorisasi</li>
+                                <li>Melengkapkan kuadrat</li>
+                                <li>Rumus kuadrat (rumus ABC)</li>
+                            </ol>
+                            <p>Metode mana yang ingin Anda pelajari lebih dulu?</p>
+                            <span class="message-time">14:33</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-container">
+                    <div class="input-actions">
+                        <button class="btn-icon">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                        <button class="btn-icon">
+                            <i class="fas fa-paperclip"></i>
+                        </button>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" placeholder="Ketik pesan Anda di sini...">
+                        <button class="btn-icon">
+                            <i class="fas fa-smile"></i>
+                        </button>
+                    </div>
+                    <button class="send-button">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script_chat.js"></script>
+</body>
+</html>
